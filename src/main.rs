@@ -4,15 +4,6 @@ fn round_down_to_nearest(x: f64, min_plate_size: f64) -> f64 {
     (x / min_plate_size).floor() * min_plate_size
 }
 
-/* struct Set {
-    comment: String,
-    exercise: String,
-    reps: u8,
-    unit: String,
-    video_url: String,
-    weight: u8,
-}*/
-
 fn main() {
     let args: Vec<String> = env::args().collect();
 
